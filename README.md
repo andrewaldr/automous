@@ -32,7 +32,7 @@ Open http://localhost:5173. Other scripts:
 The build is fully static (relative `base`), so `dist/` can be hosted anywhere.
 No network calls are made beyond loading the game's own files.
 
-**Live build:** https://be-aa8.github.io/automous/ is deployed by
+**Live build:** https://andrewaldr.github.io/automous/ is deployed by
 `.github/workflows/pages.yml` on every push to the default branch (one-time
 setup: Settings → Pages → Source: GitHub Actions).
 
